@@ -30,5 +30,5 @@ try {
     }
     responder(['estado' => 'ok', 'productos' => $productos]);
 } catch (Throwable $e) {
-    responderError('Error del servidor', 500);
+    responderError($e->getMessage(), 500);
 }
