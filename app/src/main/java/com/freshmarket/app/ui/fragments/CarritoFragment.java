@@ -139,7 +139,7 @@ public class CarritoFragment extends Fragment implements CarritoAdapter.Listener
             Toast.makeText(requireContext(), R.string.carrito_vacio_aviso, Toast.LENGTH_SHORT).show();
             return;
         }
-        View form = LayoutInflater.from(requireContext()).inflate(R.layout.dialog_confirmar_pedido, null);
+        View form = LayoutInflater.from(requireContext()).inflate(R.layout.dialog_datos_cliente, null);
         EditText etNombre = form.findViewById(R.id.etNombre);
         EditText etDireccion = form.findViewById(R.id.etDireccion);
 
