@@ -163,13 +163,12 @@ public class CarritoFragment extends Fragment implements CarritoAdapter.Listener
 
     private void enviarPedido(String nombre, String direccion) {
         setCargando(true);
-        double total = Math.round(calcularTotal() * 100.0) / 100.0;
 
-        // Contrato con A: ApiClient.crearPedido(cliente, direccion, total, lineas, callback)
-        // El callback debe llegar en el hilo principal (lo gestiona ApiClient con Handler).
-        new ApiClient().crearPedido(nombre, direccion, total, itemsActuales, new ApiCallback<Integer>() {
+        // El servidor calcula el total con sus precios, así que solo enviamos cliente, dirección y líneas.
+        // El callback llega en el hilo principal (lo gestiona ApiClient con Handler).
+        ApiClient.crearPedido(nombre, direccion, itemsActuales, new ApiCallback<Integer>() {
             @Override
-            public void onExito(Integer pedidoId) {
+            public void onSuccess(Integer pedidoId) {
                 if (!isAdded()) return;
                 setCargando(false);
                 dao.vaciar();
