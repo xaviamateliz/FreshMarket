@@ -11,6 +11,7 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.bumptech.glide.Glide;
 import com.freshmarket.app.R;
 import com.freshmarket.app.model.Producto;
 
@@ -78,7 +79,12 @@ public class ProductoAdapter extends RecyclerView.Adapter<ProductoAdapter.Produc
                         : android.R.drawable.btn_star_big_off
         );
 
-        holder.ivProducto.setImageResource(android.R.drawable.ic_menu_gallery);
+        // Carga de la imagen remota con Glide (antes se ponía siempre el icono genérico)
+        Glide.with(holder.ivProducto)
+                .load(producto.getImagenUrl())
+                .placeholder(android.R.drawable.ic_menu_gallery)
+                .error(android.R.drawable.ic_menu_gallery)
+                .into(holder.ivProducto);
 
         boolean hayStock = stock > 0;
         holder.btnMas.setEnabled(hayStock);
