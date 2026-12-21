@@ -1,2 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android" />
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_catalogo"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Catálogo" />
+    <item
+        android:id="@+id/nav_carrito"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="Carrito" />
+    <item
+        android:id="@+id/nav_pedidos"
+        android:icon="@android:drawable/ic_menu_recent_history"
+        android:title="Pedidos" />
+</menu>

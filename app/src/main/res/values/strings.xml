@@ -1,3 +1,22 @@
 <resources>
     <string name="app_name">FreshMarket</string>
+    <!-- ===== Carrito (parte B) ===== -->
+    <string name="carrito_vacio">Tu carrito está vacío</string>
+    <string name="carrito_vacio_aviso">El carrito está vacío</string>
+    <string name="base_imponible">Base imponible</string>
+    <string name="iva_10">IVA (10 %)</string>
+    <string name="total_pagar">Total a pagar</string>
+    <string name="confirmar_pedido">Confirmar pedido</string>
+    <string name="confirmar_titulo">Datos de entrega</string>
+    <string name="confirmar_enviar">Enviar pedido</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_direccion">Dirección o notas</string>
+    <string name="campo_obligatorio">Campo obligatorio</string>
+    <string name="pedido_ok_titulo">¡Pedido confirmado!</string>
+    <string name="pedido_ok_mensaje">Tu número de pedido es el %1$d.</string>
+    <string name="pedido_error">No se pudo enviar el pedido: %1$s</string>
+    <string name="imagen_producto">Imagen del producto</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="mas">Aumentar cantidad</string>
+    <string name="menos">Disminuir cantidad</string>
 </resources>
